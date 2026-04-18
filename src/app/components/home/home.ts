@@ -8,12 +8,12 @@ import { Title, Meta } from '@angular/platform-browser';
   styleUrl: './home.scss',
 })
 export class Home implements OnInit {
-  constructor(private title: Title, private meta: Meta) {}
+  constructor(private title: Title, private meta: Meta) { }
 
   ngOnInit() {
-    this.title.setTitle('Muktadeer - Digital Architect | Professional Portfolio');
-    this.meta.updateTag({ name: 'description', content: 'Explore the portfolio of Muktadeer, a digital architect showcasing enterprise-grade solutions and modern web applications.' });
-    this.meta.updateTag({ property: 'og:title', content: 'Muktadeer - Digital Architect | Professional Portfolio' });
-    this.meta.updateTag({ property: 'og:description', content: 'Explore the portfolio of Muktadeer, a digital architect showcasing enterprise-grade solutions and modern web applications.' });
+    this.title.setTitle('Muktadeer - Senior Software Developer | Professional Portfolio');
+    this.meta.updateTag({ name: 'description', content: 'Explore the portfolio of Muktadeer, a Senior Software Developer showcasing enterprise-grade solutions and modern web applications.' });
+    this.meta.updateTag({ property: 'og:title', content: 'Muktadeer - Senior Software Developer | Professional Portfolio' });
+    this.meta.updateTag({ property: 'og:description', content: 'Explore the portfolio of Muktadeer, a Senior Software Developer showcasing enterprise-grade solutions and modern web applications.' });
   }
 }
