@@ -1,0 +1,39 @@
+<!-- TopAppBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#0b1326]/70 backdrop-blur-xl transition-all border-none" data-aos="fade-down" data-aos-duration="800">
+  <div class="flex justify-between items-center max-w-7xl mx-auto px-6 h-24">
+    <div class="flex items-center gap-3">
+      <span class="material-symbols-outlined text-[#c3c0ff] text-2xl" data-icon="architecture">architecture</span>
+      <span class="text-xl font-extrabold tracking-tighter text-[#c3c0ff] font-headline">Digital Architect</span>
+    </div>
+    <div class="hidden md:flex items-center gap-10 font-['Manrope'] tracking-tight text-lg">
+      <a routerLink="/" routerLinkActive="text-white border-b-2 border-white" [routerLinkActiveOptions]="{exact: true}" class="text-[#c3c0ff] pb-1 hover:text-white transition-all duration-300">Home</a>
+      <a routerLink="/work" routerLinkActive="text-white border-b-2 border-white" class="text-[#4d44e3] font-medium hover:text-white transition-all duration-300">Work</a>
+      <a routerLink="/skills" routerLinkActive="text-white border-b-2 border-white" class="text-[#4d44e3] font-medium hover:text-white transition-all duration-300">Skills</a>
+      <a routerLink="/contact" routerLinkActive="text-white border-b-2 border-white" class="text-[#4d44e3] font-medium hover:text-white transition-all duration-300">Resume</a>
+    </div>
+    <button routerLink="/contact" class="bg-primary text-on-primary px-6 py-2.5 rounded-xl font-bold tracking-tight active:scale-95 transition-transform hover:shadow-lg hover:shadow-primary/30">
+        Contact
+    </button>
+  </div>
+</nav>
+
+<!-- BottomNavBar (Mobile Only) -->
+<div class="md:hidden fixed bottom-6 left-0 w-full z-50 flex justify-around items-center px-4 mb-4" style="z-index: 100;">
+  <div class="bg-[#060e20]/80 backdrop-blur-lg w-[90%] max-w-md rounded-full border border-[#464554]/15 shadow-[0_20px_50px_rgba(6,14,32,0.4)] flex justify-around items-center p-2" data-aos="zoom-in" data-aos-offset="0">
+    <a routerLink="/" routerLinkActive="bg-[#4d44e3] text-white shadow-lg shadow-primary/40 -translate-y-2 hover:-translate-y-3" [routerLinkActiveOptions]="{exact: true}" class="flex flex-col items-center justify-center rounded-full w-12 h-12 transition-all group">
+      <span class="material-symbols-outlined text-lg" data-icon="home">home</span>
+    </a>
+    <a routerLink="/work" routerLinkActive="bg-[#4d44e3] text-white shadow-lg shadow-primary/40 -translate-y-2 hover:-translate-y-3" class="flex flex-col items-center justify-center rounded-full w-12 h-12 text-[#464554] hover:text-[#c3c0ff] transition-all group">
+      <span class="material-symbols-outlined text-lg group-hover:-translate-y-1 transition-transform" data-icon="code">code</span>
+      <span class="font-['Inter'] text-[8px] uppercase tracking-widest mt-1">Work</span>
+    </a>
+    <a routerLink="/skills" routerLinkActive="bg-[#4d44e3] text-white shadow-lg shadow-primary/40 -translate-y-2 hover:-translate-y-3" class="flex flex-col items-center justify-center rounded-full w-12 h-12 text-[#464554] hover:text-[#c3c0ff] transition-all group">
+      <span class="material-symbols-outlined text-lg group-hover:-translate-y-1 transition-transform" data-icon="terminal">terminal</span>
+      <span class="font-['Inter'] text-[8px] uppercase tracking-widest mt-1">Skills</span>
+    </a>
+    <a routerLink="/contact" routerLinkActive="bg-[#4d44e3] text-white shadow-lg shadow-primary/40 -translate-y-2 hover:-translate-y-3" class="flex flex-col items-center justify-center rounded-full w-12 h-12 text-[#464554] hover:text-[#c3c0ff] transition-all group">
+      <span class="material-symbols-outlined text-lg group-hover:-translate-y-1 transition-transform" data-icon="description">description</span>
+      <span class="font-['Inter'] text-[8px] uppercase tracking-widest mt-1">Resume</span>
+    </a>
+  </div>
+</div>

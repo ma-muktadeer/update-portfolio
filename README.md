@@ -1,59 +1,59 @@
-# Portfolio
+# Muktadeer | Digital Architect Portfolio
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.15.
+A modern, highly-polished, and animated personal portfolio built for **Muktadeer** – showcasing a blend of logic and aesthetics. Powered by Angular and styled entirely with Tailwind CSS using the official Stitch Custom Design system.
 
-## Development server
+![Portfolio Preview Showcase](https://lh3.googleusercontent.com/aida-public/AB6AXuDnd-uXAQg0jtzVlomJU98gcaRQKG1qxXzERdytUDFrNaKBHB3P_YZLsbISv8_tNNFJa_VAv1_hY-xwGoMsZjxK9pnUi8lw-Xd8wo2H_1CWk1GHJM0coREiaLmtWhd6x5fDQze4lHDSd9NuXwuqsCJOlqKBAqHv26Rj_I6nYHM5S6aHZ3Ytz4fvUwU3wxVI5Z3lZ7Gl6WvBGdhEzvkx-IM39Z0hXKlaVuWxhwQuvTJXjyQyDdthyqs4bMnTCXGIy4HQt9JKSBNKhw)
 
-To start a local development server, run:
+## 🌟 Key Features
 
-```bash
-ng serve
-```
+*   **Modern Aesthetics**: Glassmorphism navbar, rich gradients (`.hero-gradient`), and premium dark-mode custom tokens.
+*   **Bento Grid Architecture**: Skilful display of frontend, backend, tools, and methodologies in an elegant masonry-style grid.
+*   **Scroll & Viewport Animations**: Integrated `AOS` (Animate On Scroll) for high-end, smooth element reveals (fade-up, zoom-in, stagger delays) and Tailwind custom keyframes (spin, ping).
+*   **Best-in-Class SEO**: Implemented Angular's `Meta` and `Title` services to dynamically load OpenGraph descriptors, keywords, and author tags for pristine crawler visibility.
+*   **Responsive Excellence**: Distinct layout transformations from Desktop to Mobile, featuring a fully functional sticky bottom navigation bar specifically tailored to touch-screen ergonomics.
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+---
 
-## Code scaffolding
+## 🛠️ Tech Stack
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+*   **Framework:** Angular v20
+*   **Styling:** Tailwind CSS (Custom Configuration)
+*   **Interactivity & Animation:** CSS / Angular Meta API / AOS Library
+*   **Fonts/Typography:** Inter & Manrope (Google Fonts)
+*   **Icons:** Google Material Symbols (Outlined)
 
-```bash
-ng generate component component-name
-```
+---
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+## 🚀 Getting Started
 
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+### Prerequisites
+Make sure you have Node.js installed, then install the dependencies:
 
 ```bash
-ng test
+npm install
+npm install -g @angular/cli
 ```
 
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
+### Development Server
+Run the local development server:
 ```bash
-ng e2e
+npm run start
 ```
+Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+### Build Production Version
+```bash
+npm run build
+```
+The build artifacts will be stored in the `dist/` directory, thoroughly optimized and minified for deployment.
 
-## Additional Resources
+---
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+## 💡 Customization & Modification
+
+1.  **Tailwind Settings**: The primary color tokens, dynamic surfaces, and font-families are declared in `tailwind.config.js`. You can tweak the entire palette effortlessly.
+2.  **SEO Metadata**: Navigate to `src/app/app.ts` to update any of the Open Graph titles, Site descriptions, or Twitter cards.
+3.  **AOS Configuration**: Initialization options such as animation speed and view-offsets can be found within the `ngOnInit` hook in `app.ts`.
+
+---
+*Designed & Delivered with 💙 by Antigravity*
